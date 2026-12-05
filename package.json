@@ -29,7 +29,6 @@
     "upnp": "cli/upnp.js"
   },
   "engines": {
-    "homebridge": "^2.5.1",
     "node": "26.14.0||^26||^24||^22"
   },
   "dependencies": {
